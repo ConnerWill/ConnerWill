@@ -1,7 +1,6 @@
 <div align="right">
 
 ![connerwill.com](https://img.shields.io/website?down_color=%23ff0000&down_message=offline&label=connerwill.com&up_color=%2300ff00&up_message=online&url=https%3A%2F%2Fconnerwill.com)
-![dampsock.com](https://img.shields.io/website?down_color=%23ff0000&down_message=offline&label=dampsock.com&up_color=%2300ff00&up_message=online&url=https%3A%2F%2Fdampsock.com)
 
 </div>
 <div align="right">
@@ -52,7 +51,6 @@
    <a href="https://gitlab.com/ConnerWill"><kbd> GitLab </kbd></a>
    <a href="https://github.com/ConnerWill?tab=repositories"><kbd> Repositories </kbd></a>
    <a href="https://gist.github.com/ConnerWill"><kbd> Gists </kbd></a>
-   <a href="https://dampsock.com"><kbd> dampsock.com </kbd></a>
    <a href="https://connerwill.com"><kbd> connerwill.com </kbd></a>
    <a href="https://connerwill.com"><kbd><kbd> &#x274D; </kbd> &#x2672; </kbd></a>
   </kbd>
@@ -70,7 +68,6 @@
    <a href="https://gitlab.com/ConnerWill"><kbd> GitLab </kbd></a>
    <a href="https://github.com/ConnerWill?tab=repositories"><kbd> Repositories </kbd></a>
    <a href="https://gist.github.com/ConnerWill"><kbd> Gists </kbd></a>
-   <a href="https://dampsock.com"><kbd> dampsock.com </kbd></a>
    <a href="https://connerwill.com"><kbd> connerwill.com </kbd></a>
    <a href="https://connerwill.com"><kbd><kbd> &#x262C; </kbd> &#x26C0; </kbd></a>
   </kbd>
